@@ -1,0 +1,8 @@
+{
+  "name": "VisaGuideAI Pro",
+  "description": "AI-powered immigration intelligence platform for visa requirements, document analysis, and interview preparation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
